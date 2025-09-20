@@ -1,0 +1,199 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to bottom, #f4f4f4, #eaeaea);
+  color: #b30059; 
+}
+
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+
+header {
+  background-color: #ffe6f2; 
+  color: #b30059; 
+  text-align: center;
+  padding: 30px;
+  border-radius: 8px;
+}
+header h1 {
+  font-family: 'Merriweather', serif;
+  margin: 0;
+}
+header .tagline {
+  font-style: italic;
+  font-size: 18px;
+}
+
+
+.about {
+  margin: 20px 0;
+}
+.about h2 {
+  color: #b30059; 
+}
+.about p {
+  line-height: 1.6;
+}
+
+
+.lists h2 {
+  margin-top: 20px;
+  color: #b30059; 
+}
+ol, ul {
+  margin-left: 30px;
+  line-height: 1.6;
+  color: #b30059; 
+}
+ul {
+  list-style-type: square;
+}
+
+
+.image {
+  text-align: center;
+  margin: 30px 0;
+}
+.image img {
+  max-width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+
+.links {
+  text-align: center;
+  margin-top: 20px;
+}
+.links a {
+  color: #b30059; 
+  text-decoration: none;
+  margin: 0 10px;
+}
+.links a:hover {
+  text-decoration: underline;
+}
+.btn {
+  display: inline-block;
+  background-color: #b30059; 
+  color: white;
+  padding: 10px 20px;
+  margin-top: 15px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+.btn:hover {
+  background-color: #800040; 
+}
+
+/* Table styling */
+.info-table {
+  margin: 20px auto;
+  text-align: center;
+}
+
+.info-table table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 50%;
+  background-color: #ffe6f2; 
+}
+
+.info-table th, .info-table td {
+  border: 1px solid #ff99cc; 
+  padding: 10px;
+  text-align: center;
+  color: #b30059; 
+}
+
+.info-table th {
+  background-color: #ffb3d9; 
+  font-weight: bold;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f9f9f9;
+  color: #000; /* основной текст черный */}
+
+/* Page heading */
+#page-title {
+  text-align: center;
+  color: #000; /* черный заголовок */
+  margin-bottom: 20px;
+}
+
+/* Table styling */
+table {
+  width: 80%;
+  margin: 0 auto 40px auto;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+  color: #000; /* текст в таблице черный */
+}
+
+th {
+  background-color: #333; /* тёмно-серый фон заголовка */
+  color: #fff; /* белый текст в шапке */
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2; /* светло-серый фон для чётных строк */
+}
+
+.highlight-row {
+  background-color: #e6e6e6; /* выделенная строка (серый оттенок) */
+}
+
+/* Form styling */
+.feedback-form {
+  width: 400px;
+  margin: 0 auto;
+  background-color: #f2f2f2; /* светло-серый фон формы */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.feedback-form label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  color: #000; /* черный цвет текста label */
+}
+
+.feedback-form input[type="text"],
+.feedback-form input[type="email"],
+.feedback-form select,
+.feedback-form textarea {
+  width: 95%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  color: #000; /* черный текст внутри полей */
+}
+
+.feedback-form input[type="submit"] {
+  background-color: #333; /* тёмно-серый фон кнопки */
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.feedback-form input[type="submit"]:hover {
+  background-color: #111; /* почти черный при наведении */
+}

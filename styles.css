@@ -1,0 +1,62 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+#header {
+  background-color: #4CAF50; /* зелёный фон */
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Navbar */
+#navbar {
+  background-color: #333; /* тёмно-серый фон */
+  overflow: hidden;
+}
+#navbar a {
+  float: left;
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+}
+#navbar a:hover {
+  background-color: #111; /* при наведении */
+}
+
+/* Sidebar and content */
+#container {
+  overflow: hidden;
+  padding: 10px;
+}
+#sidebar {
+  float: left;
+  width: 25%;
+  background-color: #f4f4f4; /* светло-серый фон */
+  padding: 15px;
+  border-right: 2px solid #ddd;
+}
+#content {
+  float: right;
+  width: 70%;
+  background-color: #fafafa; /* бело-серый фон */
+  padding: 15px;
+  border-left: 2px solid #ddd;
+}
+
+/* Footer */
+#footer {
+  clear: both;
+  background-color: #4CAF50; /* зелёный фон */
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+
